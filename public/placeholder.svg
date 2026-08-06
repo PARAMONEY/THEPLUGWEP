@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600" role="img" aria-label="THE PLUG">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0d0714"/>
+      <stop offset="1" stop-color="#1a0f2e"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#g)"/>
+  <g fill="none" stroke="#8b5cf6" stroke-width="10" stroke-linecap="round" opacity="0.8">
+    <path d="M360 250v-40M440 250v-40"/>
+    <rect x="340" y="250" width="120" height="90" rx="16" fill="#8b5cf6" fill-opacity="0.15"/>
+    <path d="M400 340v40q0 40 -40 40h-30"/>
+  </g>
+  <text x="400" y="470" fill="#a78bfa" font-family="system-ui,sans-serif" font-size="34" font-weight="800" text-anchor="middle" letter-spacing="4">THE PLUG</text>
+</svg>
